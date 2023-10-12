@@ -2,6 +2,8 @@
 
 This document outlines the various tunable parameters for the reinforcement learning agent designed for the game TrackMania. Adjusting these parameters can optimize the agent's performance and adaptability to different tracks and scenarios.
 
+All the aforementioned parameters and configurations in this wiki page can be found in the `misc.py` file.
+
 ## Screen dimensions
 
 Parameters related to game rendering and the resolution that the neural network uses for processing.
