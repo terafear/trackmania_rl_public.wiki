@@ -57,7 +57,7 @@ Parameters that manage the balance between trying new strategies (exploration) a
 Parameters governing the agent's memory, where past experiences are stored for learning.
 
 - **buffer_test_ratio**: The portion of the replay buffer reserved for testing, ensuring validation doesn't affect training data.
-- **n_steps**: The interval between updates to the agent's policy network. Bigger intervals may lead to smoother, albeit slower, learning.
+- **n_steps**: The number of future steps considered when estimating the return of an action, combining both immediate and future rewards up to the nth step to better inform the agent's decisions.
 
 ## Rewards
 
@@ -73,8 +73,8 @@ Insights into the design and dimensions of the neural network.
 
 - **conv_head_output_dim**: The output size of the convolutional head, capturing detail from input images.
 - **iqn_embedding_dimension**: In IQN (Implicit Quantile Networks), this is the size of the embeddings for different quantiles.
-- **iqn_k**: The number of nearest neighbors IQN considers for quantile approximations.
-- **iqn_kappa**: A parameter affecting the quantile approximation in IQN, typically related to temperature or variance.
+- **iqn_k**: **Redacted till correct description is made**
+- **iqn_kappa**: **Redacted till correct description is made**
 
 ## Learning
 
