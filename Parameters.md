@@ -73,8 +73,8 @@ Insights into the design and dimensions of the neural network.
 
 - **conv_head_output_dim**: The output size of the convolutional head, capturing detail from input images.
 - **iqn_embedding_dimension**: In IQN (Implicit Quantile Networks), this is the size of the embeddings for different quantiles.
-- **iqn_k**: **Redacted till correct description is made**
-- **iqn_kappa**: **Redacted till correct description is made**
+- **iqn_k**: This parameter represents the number of quantile samples used for the estimation of the Q-values during the forward pass of the network. In the context of IQN, quantiles are used to approximate the full distribution of Q-values. By sampling multiple quantiles, the network can capture a more comprehensive representation of the Q-value distribution. The value of iqn_k determines how many such quantiles are sampled.
+- **iqn_kappa**: This parameter is related to the Huber loss used in the training process. The Huber loss is a combination of the mean squared error and the mean absolute error. The iqn_kappa determines the threshold at which the loss transitions from a quadratic to a linear form. In the context of IQN, this loss is used to compute the "pinball loss" between the predicted and target quantile values. The iqn_kappa value affects the sensitivity of this loss to prediction errors.
 
 ## Learning
 
