@@ -13,7 +13,7 @@ Welcome to the `trackmania_rl` project usage guide. Here, we'll walk you through
 2. **Generate Checkpoints**:
    
    Run the script designed to observe your manual run and extract "virtual checkpoints" you can do this by running the following command:
-"python ./scripts/observe_manual_run_to_extract_checkpoints.py`
+`python ./scripts/observe_manual_run_to_extract_checkpoints.py`
 
 
 3. **Play Through the Map**: 
