@@ -19,7 +19,7 @@ TMInterface is a tool that provides enhanced functionality for Trackmania Nation
 
 **How to Install:**  
 - Download [TMInterface 1.4.3](https://donadigo.com/files/TMInterface/TMInterface_1.4.3_Setup.exe) (recommended version for our project).
-- Follow the installation instructions on the [TMInterface website](https://donadigo.com/tminterface/).
+- Follow the installation instructions on the [TMInterface website](https://donadigo.com/tminterface/installation).
 
 3. **Python 3.10**
 
